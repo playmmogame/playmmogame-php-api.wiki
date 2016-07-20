@@ -8,4 +8,4 @@ Welcome to the playmmogame-php-api wiki!
 
 4）Good news! You can add your games here by user interface.
 
-if you have any question,pls contact with us via developer@playmmogame.com
+If you have any question,pls contact with us via developer@playmmogame.com
