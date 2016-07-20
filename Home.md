@@ -1,14 +1,10 @@
 Welcome to the playmmogame-php-api wiki!
 
-1) You Need Register User On Our website.
+1) Firstly, you need to Register User on our site.
+2) Join our Developer Center from https://playmmogame.com/developer/join
 
-2) Join Our Developer Center https://playmmogame.com/developer/join
+3) We'll check your information and approve it if there's no problem.
 
-3) We review your information, If not, we will review your。
+4）Good news! You can add your games here by user interface.
 
-4）Congratulations, you can add games to our platform, and complete user interface in accordance docking
-
-
-if you have any question,pls contact us 
-
-developer@playmmogame.com
+if you have any question,pls contact with us via developer@playmmogame.com
